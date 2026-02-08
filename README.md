@@ -1,2 +1,8 @@
-# GravityCircuit-TasTool
-trying to make some tas tools for gravitycircuit
+# GravityCircuit Tas Tool
+Tool For Making TASing
+
+ - [x] Slowdown and Fast Forward
+ - [ ] SaveState
+ - [ ] Frame Advance (W.I.P)
+ - [ ] Input File
+ - [ ] Input Emulating
